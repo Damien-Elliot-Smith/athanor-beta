@@ -1,4 +1,4 @@
-# Athanor Private Beta 1 (0.1.133): notes for testers
+# Athanor Beta 1 (0.1.133): notes for testers
 
 Thank you for trying Athanor. It runs a language model on your phone, so your chats stay on the phone. This is a test build. It is
 not finished, and some things will be slow or wrong. Telling us when that happens is the most useful thing you can do.
@@ -13,7 +13,7 @@ not finished, and some things will be slow or wrong. Telling us when that happen
 ## Installing
 
 1. Download `Athanor-0.1.133-enginetest.apk` onto the phone from the
-   [Private Beta 1 download link](https://github.com/Damien-Elliot-Smith/athanor-beta/raw/main/downloads/Athanor-0.1.133-enginetest.apk).
+   [Beta 1 download link](https://github.com/Damien-Elliot-Smith/athanor-beta/raw/main/downloads/Athanor-0.1.133-enginetest.apk).
 2. Open it. Android may say it can't install apps from this source. If it does, tap Settings, allow it for the app you opened the
    file with (for example your browser or Files), then go back and tap Install.
 3. Open Athanor. Its icon is a furnace.

@@ -9,7 +9,7 @@ Athanor is an Android app that runs a language model on your phone, so your chat
 model is called Aletheia. Every reply comes with a receipt: a record of which model made the reply, which tools it used, and
 what the app could and couldn't check. A receipt shows what ran, not whether the answer is right. The model can still be wrong.
 
-## Current round: Private Beta 1
+## Current round: Beta 1
 
 - App version: **0.1.133** (versionCode 149)
 - This round is **offline only**. Please use only the model on your phone and don't set up the online service (Groq).
@@ -18,7 +18,7 @@ what the app could and couldn't check. A receipt shows what ran, not whether the
 ## Download
 
 Tap this link on your phone to download the APK:
-**[Download Athanor Private Beta 1 (0.1.133)](https://github.com/Damien-Elliot-Smith/athanor-beta/raw/main/downloads/Athanor-0.1.133-enginetest.apk)**
+**[Download Athanor Beta 1 (0.1.133)](https://github.com/Damien-Elliot-Smith/athanor-beta/raw/main/downloads/Athanor-0.1.133-enginetest.apk)**
 
 The file is `Athanor-0.1.133-enginetest.apk` (15,047,228 bytes). It is also in the [downloads](downloads) folder.
 
