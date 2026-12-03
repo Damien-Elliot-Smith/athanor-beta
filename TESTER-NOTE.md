@@ -6,7 +6,8 @@ not finished, and some things will be slow or wrong. Telling us when that happen
 ## What you need
 
 - An Android phone with Android 11 or newer.
-- Free space for the model: about 1.5 GB for the small model, or about 3 GB for the larger one, plus room for the app.
+- Free space for the model download: about 1.3 GB for Qwen3.5-2B (1,280,835,840 bytes), or about 2.7 GB for Qwen3.5-4B
+  (2,740,937,888 bytes), plus room for the app.
 - Wi-Fi for the one-time model download. After that, Athanor works without internet.
 
 ## Installing
