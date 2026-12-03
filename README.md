@@ -17,10 +17,10 @@ what the app could and couldn't check. A receipt shows what ran, not whether the
 
 ## Download
 
-Get the APK from the release page:
-**[Private Beta 1](https://github.com/Damien-Elliot-Smith/athanor-beta/releases/tag/private-beta-1)**
+Tap this link on your phone to download the APK:
+**[Download Athanor Private Beta 1 (0.1.133)](https://github.com/Damien-Elliot-Smith/athanor-beta/raw/main/downloads/Athanor-0.1.133-enginetest.apk)**
 
-The file is `Athanor-0.1.133-enginetest.apk` (15,047,228 bytes).
+The file is `Athanor-0.1.133-enginetest.apk` (15,047,228 bytes). It is also in the [downloads](downloads) folder.
 
 ## What you need
 

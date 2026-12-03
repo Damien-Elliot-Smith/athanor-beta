@@ -12,7 +12,7 @@ not finished, and some things will be slow or wrong. Telling us when that happen
 ## Installing
 
 1. Download `Athanor-0.1.133-enginetest.apk` onto the phone from the
-   [Private Beta 1 release page](https://github.com/Damien-Elliot-Smith/athanor-beta/releases/tag/private-beta-1).
+   [Private Beta 1 download link](https://github.com/Damien-Elliot-Smith/athanor-beta/raw/main/downloads/Athanor-0.1.133-enginetest.apk).
 2. Open it. Android may say it can't install apps from this source. If it does, tap Settings, allow it for the app you opened the
    file with (for example your browser or Files), then go back and tap Install.
 3. Open Athanor. Its icon is a furnace.
